@@ -1,1 +1,4 @@
 today we learned git
+
+
+texting date 27/6/2026
